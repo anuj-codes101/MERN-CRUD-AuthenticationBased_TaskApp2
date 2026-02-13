@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'https://mern-crud-authenticationbased-taskapp2-1.onrender.com',
+    baseURL: 'https://mern-crud-authenticationbased-taskapp2-1.onrender.com/api',
     headers: {
         'Content-Type': 'application/json',
     },
